@@ -686,7 +686,9 @@
       "ticker": "BTC-USD",
       "target_price": 50000,
       "condition": "below",
-      "triggered": false
+      "triggered": true,
+      "triggered_at": "2026-12-04T18:18:34-03:00",
+      "trigger_price": 48364.05
     },
     {
       "ticker": "BTC-USD",
