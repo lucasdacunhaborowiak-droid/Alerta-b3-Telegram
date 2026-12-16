@@ -54,7 +54,9 @@
       "ticker": "ITUB4.SA",
       "target_price": 37.9,
       "condition": "below",
-      "triggered": false
+      "triggered": true,
+      "triggered_at": "2026-12-16T03:16:51-03:00",
+      "trigger_price": 37.61
     },
     {
       "ticker": "ITUB4.SA",
@@ -510,7 +512,9 @@
       "ticker": "MCCI11.SA",
       "target_price": 82.74,
       "condition": "below",
-      "triggered": false
+      "triggered": true,
+      "triggered_at": "2026-12-16T03:16:51-03:00",
+      "trigger_price": 82.74
     },
     {
       "ticker": "HGRU11.SA",
